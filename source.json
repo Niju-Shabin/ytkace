@@ -3,7 +3,7 @@
   "identifier": "com.custom.ytkace.direct",
   "subtitle": "Auto-synced from github.com/itzzace/ytkace",
   "description": "Pulls official YTKACE IPAs directly from GitHub Releases.",
-  "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/Resources/YTKACE.bundle/icon.png",
+  "iconURL": "https://raw.githubusercontent.com/Niju-Shabin/ytkace/main/icon.png",
   "tintColor": "FF0000",
   "website": "https://github.com/itzzace/ytkace",
   "apps": [
@@ -13,7 +13,7 @@
       "developerName": "itzzace",
       "subtitle": "YTKACE 1.2.1 \u00b7 YouTube 21.49.5",
       "localizedDescription": "by @itzzace0\n\nWhat's new:\n\u2022 Updated to YouTube 21.49.5\n\u2022 Downloads player now has a queue with shuffle, repeat and autoplay, and YouTube-style controls\n\u2022 Added Classic Font (turns off YouTube's new title font)\n\u2022 Added Remove Comment GIFs\n\u2022 Added YouTube Volume Boost gesture to boost the player's volume past 100%\n\u2022 Added PiP Only With Button\n\u2022 Added Remove Ask\n\u2022 Added Remove Lens\n\u2022 Ukrainian translation\n\nFixed:\n\u2022 Dynamic Island showing Now Playing while the app is open with Background Audio on\n\u2022 Menu icons and text not lining up\n\u2022 Profile picture not showing in the iPhone Duo tab bar\n\u2022 TV client downloads failing on newer YouTube players\n\u2022 Tab bar freezing after swiping out of a Short\n\u2022 Hidden Save button coming back when a Short is paused\n\u2022 Download spacing and Ask overlapping other buttons\n\u2022 Thanks not hiding and Ask not moving into \u22ef\n\u2022 iPad fullscreen bar cutting off buttons\n\u2022 \u22ef rows in right-to-left languages\n\u2022 Missing Shorts and post markers\n\u2022 Shorts download button landing on Like and \u22ef moving down after switching tabs\n\nYouTube 21.49.5 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.2.1_YouTube_21.49.5.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.2.1_YouTube_iOS16_21.33.6.ipa` for iOS 16\n",
-      "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/Resources/YTKACE.bundle/icon.png",
+      "iconURL": "https://raw.githubusercontent.com/Niju-Shabin/ytkace/main/icon.png",
       "tintColor": "FF0000",
       "version": "21.49.5",
       "versionDate": "2026-12-07T17:57:10Z",
