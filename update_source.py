@@ -34,7 +34,7 @@ source = {
     "identifier": "com.custom.ytkace.direct",
     "subtitle": "Auto-synced from github.com/itzzace/ytkace",
     "description": "Pulls official YTKACE IPAs directly from GitHub Releases.",
-    "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/Resources/YTKACE.bundle/icon.png",
+    "iconURL": "https://raw.githubusercontent.com/Niju-Shabin/ytkace/main/icon.png",
     "tintColor": "FF0000",
     "website": f"https://github.com/{REPO}",
     "apps": [
@@ -44,7 +44,7 @@ source = {
             "developerName": "itzzace",
             "subtitle": f"YTKACE {ytkace_version} · YouTube {yt_version}",
             "localizedDescription": release.get("body", "Official YTKACE release."),
-            "iconURL": "https://raw.githubusercontent.com/itzzace/ytkace/main/Resources/YTKACE.bundle/icon.png",
+            "iconURL": "https://raw.githubusercontent.com/Niju-Shabin/ytkace/main/icon.png",
             "tintColor": "FF0000",
             "version": yt_version,
             "versionDate": release["published_at"],
